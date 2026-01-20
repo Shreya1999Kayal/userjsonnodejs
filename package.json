@@ -1,0 +1,19 @@
+{
+  "name": "test_json",
+  "version": "1.0.0",
+  "description": "json implementing through mvc structure",
+  "license": "ISC",
+  "author": "Shreya Kayal",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js",
+    "start":"node app.js"
+  },
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
